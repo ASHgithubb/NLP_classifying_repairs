@@ -1,0 +1,7 @@
+xgboost: {'f1': 0.17, 'std': 0.025}
+logreg: {'f1': 0.078, 'std': 0.003}
+rf: {'f1': 0.118, 'std': 0.019}
+
+Winner: xgboost
+Params: {'colsample_bytree': np.float64(0.8642120851935102), 'learning_rate': np.float64(0.030648536779953828), 'max_depth': 6, 'n_estimators': 400, 'subsample': np.float64(0.8320771690020777)}
+Tuned CV f1: 0.196

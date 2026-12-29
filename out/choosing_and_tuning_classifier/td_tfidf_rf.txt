@@ -1,0 +1,7 @@
+xgboost: {'f1': 0.191, 'std': 0.005}
+logreg: {'f1': 0.145, 'std': 0.002}
+rf: {'f1': 0.315, 'std': 0.015}
+
+Winner: rf
+Params: defaults (no tuning)
+Default CV f1: 0.315
