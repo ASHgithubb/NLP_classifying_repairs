@@ -1,0 +1,228 @@
+---
+title: "Repairs | NLP 2026, CogSci @AU"
+subtitle: "Anne Skamris Holm"
+author: "Group members: Anne S. H., Frederikke, Nanna"
+date: "2026"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+# Resetting the environment
+rm(list=ls()) # clears global workspace
+
+# Setting working directory
+knitr::opts_knit$set(root.dir = '.')
+
+getwd()
+```
+
+
+```{r}
+source("data_preprocessing.R")
+```
+
+# Looking into the original data
+```{r}
+#Checking for NA's
+df_original %>%
+  filter(if_any(c(Utterance, Speaker, diagnosis, visit, child_id, annotator), is.na))
+```
+
+# Sanity checks to see if the pre-processing steps work as intentionally
+```{r}
+#Checking amount of visits for each group
+df_filtered%>%
+  count(group, visit)
+
+#Checking amount of utterances
+df_filtered%>%
+  count()
+
+# Checking amount of repairs
+df_filtered%>%
+  filter(repair_or_not==1)%>%
+  count()
+
+#checking amount of utterances per speaker
+df_filtered%>%
+  count(speaker)
+
+# Checking the filtering works as expected
+unique(df_dedup$repair_order)
+unique(df_filtered$repair_order)
+
+# checking if wrong annotation is fixed correctly
+df_test1 <- df%>%
+  filter(str_detect(utterance, "that's the mommy and those are the babies"))
+
+df_filtered %>%
+  filter(between(row_id, 6795, 6805)) %>%
+  select(row_id, line, repair_order, speaker, utterance)
+
+# Checking that the duplicated are removed correctly
+df_dedup %>%
+  count(across(-c(row_id, repair_order, annotator)), name = "times") %>%
+  count(times, name = "n_lines")
+
+df %>%
+  count(across(-c(row_id, repair_order)), name = "times") %>%
+  count(times, name = "n_lines")
+
+# Checking if all special characters are removed (should be empty)
+df_filtered %>% 
+  filter(str_detect(utterance, "[^\\w\\s]")) %>% 
+  head(20)
+```
+
+# ------------ INSPECTING NUMBERS FOR THE REPORT -------------------- #
+
+```{r}
+# Selecting an excerpt of the data for the paper appendix
+df_context%>%
+  filter(between(row_id, 10252, 10262)) %>%
+  select(row_id, line, child_id, group, visit, speaker, utterance, repair_order, init_type)
+
+# Checking mean length of utterences
+df_context %>%
+  mutate(length=str_length(utterance))%>%
+  select(utterance, length)
+
+df_context %>%
+  summarise(
+    mean   = mean(str_length(utterance), na.rm = TRUE),
+    median = median(str_length(utterance), na.rm = TRUE),
+    sd     = sd(str_length(utterance), na.rm = TRUE)
+  )
+```
+
+# Checking amount of utterances, repairs and repair types
+```{r}
+#Checking amount of utterances
+df_context%>%
+  count(group, speaker)%>%
+  head(20)
+
+# Checking kinds of repairs for TD
+df_context%>%
+  filter(group=="TD")%>%
+  count(group, speaker, init_type)%>%
+  head(20)
+  
+# Checking kinds of repairs for ASD
+df_context%>%
+  filter(group=="ASD")%>%
+  count(group, speaker, init_type)%>%
+  head(20)
+```
+
+# Inspecting how many repairs are made
+```{r}
+who <- "MOT"
+
+df_1 <- df_td %>%
+  filter(speaker==who & repair_or_not == 1)
+
+n_all_td <- nrow(df_td)
+n_repair_td <- nrow(df_1)
+
+print(paste0("Amount of ", who, " repairs in TD data: ", n_repair_td, " repairs, equal to ", round(n_repair_td/n_all_td*100, 1), "% of the TD data")) 
+
+
+df_2 <- df_asd %>%
+  filter(speaker==who & repair_or_not == 1)
+
+n_all_asd <- nrow(df_asd)
+n_repair_asd <- nrow(df_2)
+
+print(paste0("Amount of ", who, " repairs in ASD data: ", n_repair_asd, " repair, equal to ", round(n_repair_asd/n_all_asd*100, 1), "% of the ASD data"))
+
+who <- "CHI"
+
+df_1 <- df_td %>%
+  filter(speaker==who & repair_or_not == 1)
+
+n_all_td <- nrow(df_td)
+n_repair_td <- nrow(df_1)
+
+print(paste0("Amount of ", who, " repairs in TD data: ", n_repair_td, " repairs, equal to ", round(n_repair_td/n_all_td*100, 1), "% of the TD data")) 
+
+
+df_2 <- df_asd %>%
+  filter(speaker==who & repair_or_not == 1)
+
+n_all_asd <- nrow(df_asd)
+n_repair_asd <- nrow(df_2)
+
+print(paste0("Amount of ", who, " repairs in ASD data: ", n_repair_asd, " repairs, equal to ", round(n_repair_asd/n_all_asd*100, 1), "% of the ASD data"))
+
+```
+
+# checking amounts of utterances and repairs in each TD dataset
+```{r}
+n_utterance_test <- nrow(df_td_test)
+n_utterance_train <- nrow(df_td_train)
+n_utterance_full <- nrow(df_td_split)
+
+print(paste0("Amount of utterances in TD train: ", n_utterance_train, " equal to: ", round(n_utterance_train/n_utterance_full*100, 1), "%")) # 80.3 for train
+print(paste0("Amount of utterances in TD test: ", n_utterance_test, " equal to: ", round(n_utterance_test/n_utterance_full*100, 1), "%")) # 19.9 for train
+
+n_repair_test <- sum(df_td_test$repair_or_not == 1)
+n_repair_train <- sum(df_td_train$repair_or_not == 1)
+n_repair_full <- sum(df_td_split$repair_or_not == 1)
+
+print(paste0("Amount of repairs in TD train: ", n_repair_train, " equal to: ", round(n_repair_train/n_repair_full*100, 1), "%")) # 80.3 for train
+print(paste0("Amount of repairs in TD test: ", n_repair_test, " equal to: ", round(n_repair_test/n_repair_full*100, 1), "%")) # 19.9 for train
+```
+
+# checking amounts of utterances and repairs in each ASD dataset
+```{r}
+n_utterance_test <- nrow(df_asd_test)
+n_utterance_train <- nrow(df_asd_train)
+n_utterance_full <- nrow(df_asd_split)
+
+print(paste0("Amount of utterances in ASD train: ", n_utterance_train, " equal to: ", round(n_utterance_train/n_utterance_full*100, 1), "%")) # 80.3 for train
+print(paste0("Amount of utterances in ASD test: ", n_utterance_test, " equal to: ", round(n_utterance_test/n_utterance_full*100, 1), "%")) # 19.9 for train
+
+n_repair_test <- sum(df_asd_test$repair_or_not == 1)
+n_repair_train <- sum(df_asd_train$repair_or_not == 1)
+n_repair_full <- sum(df_asd_split$repair_or_not == 1)
+
+print(paste0("Amount of repairs in ASD train: ", n_repair_train, " equal to: ", round(n_repair_train/n_repair_full*100, 1), "%")) # 80.3 for train
+print(paste0("Amount of repairs in ASD test: ", n_repair_test, " equal to: ", round(n_repair_test/n_repair_full*100, 1), "%")) # 19.9 for train
+```
+
+# Possible extra preprocessing for " ' "
+```{r}
+# finding all words with ' in the original data
+df_test2 <- df%>%
+  filter(str_detect(utterance, "'")) %>%
+  mutate(word = str_extract_all(utterance, "[\\w']*'[\\w']*"))%>%
+  unnest(word)%>%
+  count(word)%>%
+  arrange(n)
+```
+
+# Inspecting duplicates 
+```{r}
+#sample
+df_td_test %>%
+  filter(between(row_id, 91103, 91111) | between(row_id, 91803, 91811))
+
+#inspecting which lines have duplictaes
+left_over <- df_dedup %>%
+  group_by(child_id, visit, speaker, line) %>%
+  filter(n_distinct(annotator) > 1) %>%
+  ungroup() %>%
+  arrange(child_id, visit, line)
+
+left_over %>%
+  group_by(child_id, visit) %>%
+  summarise(n_annotators = n_distinct(annotator), .groups = "drop") %>%
+  arrange(desc(n_annotators))
+
+nrow(left_over)                      # rows involved
+count(left_over, duplicate_coding)   # rows involved
+left_over %>%                        # Inpsecting duplicates
+  select(row_id, child_id, visit, line, speaker, utterance, annotator, repair_order, duplicate_coding)
+```
