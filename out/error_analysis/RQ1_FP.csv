@@ -1,10 +1,9 @@
 row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
-13031,MOT,you don't wanna play with it,I don't wanna play with that you don't wanna play with it what do you wanna play with,,0,1,FP
 13052,MOT,no,no no why not,,0,1,FP
-13097,MOT,stop,xxx stop what is it,,0,1,FP
 13149,MOT,me to do it,I want you to do it me to do it you're supposed to do it,,0,1,FP
+13187,MOT,you can get it,you want one more you can get it you can get it,,0,1,FP
 13216,MOT,uh huh,xxx uh huh xxx,,0,1,FP
-13308,MOT,the yellow one right there,this the yellow one right there the big yellow car,,0,1,FP
+13393,MOT,no let it go,no no let it go xxx,,0,1,FP
 13433,MOT,it's being silly or you're being silly,it's being silly it's being silly or you're being silly xxx,,0,1,FP
 14842,MOT,no,no no alright,,0,1,FP
 14916,MOT,hey hey hey,no hey hey hey no,,0,1,FP
@@ -18,56 +17,61 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 15049,MOT,do you want your milk,are you thirsty do you want your milk uh huh,,0,1,FP
 15124,MOT,yeah,yeah yeah yeah,,0,1,FP
 15161,MOT,there's an elephant,there there's an elephant no,,0,1,FP
+15230,MOT,that one,eat that eat that one eat that that one okay let me see,,0,1,FP
 15252,MOT,hmm,so daddy xxx hmm so daddy xxx,,0,1,FP
 15296,MOT,no,mm no no you like that thing huh,,0,1,FP
 15328,MOT,do they,do they do they they look like they do,,0,1,FP
-15363,MOT,no,no no where,,0,1,FP
 19870,MOT,oh what you want xxx in that,xxx oh what you want xxx in that hey xxx,,0,1,FP
 20139,MOT,which one do you want,which one do you want which one do you want huh,,0,1,FP
+20142,MOT,do you want one,either do you want one you want that one,,0,1,FP
 20143,MOT,you want that one,do you want one you want that one you wanna open it,,0,1,FP
 20144,MOT,you wanna open it,you want that one you wanna open it oh you wanna stack it huh,,0,1,FP
+20145,MOT,oh you wanna stack it huh,you wanna open it oh you wanna stack it huh hey,,0,1,FP
 20149,MOT,what is it,xxx what is it a balloon,,0,1,FP
 20200,MOT,you wanna do it again,xxx you wanna do it again you wanna do it again,,0,1,FP
 20210,MOT,you wanna do it again,you wanna do it again you wanna do it again xxx,,0,1,FP
 20311,MOT,let go of that one,try this one let go of that one yeah,,0,1,FP
 20329,MOT,'cause why,xxx 'cause why 'cause I want to,,0,1,FP
-20331,MOT,'cause you want to,'cause I want to 'cause you want to that's a good reason,,0,1,FP
 20390,MOT,there's a snake on my back,there's a snake on your back there's a snake on my back there better not be,,0,1,FP
 20400,MOT,really,really really yeah,,0,1,FP
 20401,MOT,yeah,really yeah you think that was necessary,,0,1,FP
-20406,MOT,nah nah nah,no no no nah nah nah ahh man,,0,1,FP
+20433,MOT,you think the baby's hungry,do you wanna feed the baby you think the baby's hungry oh the baby's got a pillow here,,0,1,FP
+20482,MOT,oh they're at school,they at school oh they're at school okay,,0,1,FP
 20488,MOT,different school,where they going now different school yeah,,0,1,FP
-20498,MOT,is that a tunnel,is that a tunnel is that a tunnel careful,,0,1,FP
+45393,MOT,let's put her in the bath,xxx let's put her in the bath do you wanna put her in the bathtub,,0,1,FP
 45566,MOT,you wanna do it,baba you wanna do it do you wanna do it,,0,1,FP
 45567,MOT,do you wanna do it,you wanna do it do you wanna do it xxx,,0,1,FP
-45573,MOT,Bc want to build a tower,squeeze it Bc want to build a tower ah do you wanna build a tower,,0,1,FP
-45607,MOT,is this that what you want in there,xxx is this that what you want in there hold your hold your,,0,1,FP
+45733,MOT,do you wanna rinse her hair,you gonna rinse her hair do you wanna rinse her hair mm,,0,1,FP
 52247,MOT,oh you're gonna give her some juice,xxx oh you're gonna give her some juice um mm,,0,1,FP
+52250,MOT,is she all done,yeah is she all done uh huh,,0,1,FP
+52278,MOT,can you make it come out,xxx can you make it come out you did it,,0,1,FP
 52290,MOT,roar,roar roar yes he says roar,,0,1,FP
+52291,MOT,yes he says roar,roar yes he says roar in,,0,1,FP
 52371,MOT,a bow wow,bow wow a bow wow you wanna open the book,,0,1,FP
+52458,MOT,do you want me to make him stay,um do you want me to make him stay ma,,0,1,FP
 52483,MOT,do you want some,fish yea do you want some no do you want some,,0,1,FP
 52484,MOT,no do you want some,do you want some no do you want some here do you want some,,0,1,FP
 52498,MOT,that's a balloon,da that's a balloon can you say balloon,,0,1,FP
+52502,MOT,what's mommy gonna do,what's you say what's mommy gonna do yea,,0,1,FP
 52545,MOT,you wanna hold it,you wanna do it you wanna hold it uh uh,,0,1,FP
+52735,MOT,your juice,my juice your juice where is your juice,,0,1,FP
+52800,MOT,feed the baby,no not you feed the baby not you baby,,0,1,FP
 52817,MOT,you gonna put her in night nights,she has a pillow you gonna put her in night nights uh huh,,0,1,FP
-52924,MOT,choo choo,do do choo choo uh huh,,0,1,FP
+52837,MOT,wash clean clean,wash wash clean clean ee ee,,0,1,FP
 55286,MOT,a kitty cat,a kitty cat a kitty cat hey look at this,,0,1,FP
-55302,MOT,they're drinking milk,you know what they're doing they're drinking milk yes,,0,1,FP
 55316,MOT,oh they're sleeping,no they sleeping oh they're sleeping oh,,0,1,FP
 55353,MOT,what's a bird say,a bird what's a bird say tweet tweet,,0,1,FP
 55372,MOT,a horsey,a horsey a horsey what's a horse say,,0,1,FP
 55417,CHI,what's this,what what's this huh,,0,1,FP
+55594,MOT,oh really,daddy there's a big snake in there oh really yeah,,0,1,FP
 55612,MOT,you can take him out,no you take him out you can take him out no you,,0,1,FP
 55687,MOT,he says,xxx he says gesture,,0,1,FP
 55688,MOT,gesture,he says gesture oh uh,,0,1,FP
 55689,MOT,oh uh,gesture oh uh no it's not real,,0,1,FP
-55884,MOT,it the back,under here it the back no,,0,1,FP
 69400,MOT,the baby sleeping,the baby the baby sleeping hey she's awake,,0,1,FP
 69538,MOT,a cat,cat a cat what about this one,,0,1,FP
-69575,MOT,what's he eating,I think he's eating what's he eating he's eating something,,0,1,FP
-69675,MOT,I can't hear you,you have to speak up I can't hear you you're too quiet,,0,1,FP
 69749,MOT,it was a snake,it was a snake it was a snake and it this one a snake too,,0,1,FP
-69839,MOT,yeah,get out that way yeah where we gonna go,,0,1,FP
+69822,MOT,should they,should we should they is somebody gonna go somewhere,,0,1,FP
 69853,MOT,are they going to school now,xxx are they going to school now where's the school at,,0,1,FP
 69855,MOT,is school,where's the school at is school over there,,0,1,FP
 85295,MOT,this is cereal now,that's cereal this is cereal now yeah,,0,1,FP
@@ -75,24 +79,25 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 85470,MOT,right there,he wants it right here right there yeah,,0,1,FP
 85493,MOT,you want to be caught,I want to be caught you want to be caught yeah,,0,1,FP
 85499,MOT,hmm,hmm hmm xxx,,0,1,FP
+85566,MOT,no you can't,yeah I can no you can't yeah I can,,0,1,FP
 85639,MOT,you're gonna have some tea,I'm gonna have some tea you're gonna have some tea yeah,,0,1,FP
 85681,MOT,really,fish really fish,,0,1,FP
-85791,MOT,what's this in Spanish,what comes what's this in Spanish three,,0,1,FP
+85705,MOT,yeah,mommy yeah the fishie wants to be eaten,,0,1,FP
 85794,MOT,some would say,yeah some would say can you say tres,,0,1,FP
 85831,MOT,dos,dos dos tres,,0,1,FP
-86019,MOT,I'll blow it up,you blow it up I'll blow it up okay,,0,1,FP
-86028,CHI,bigger,bigger bigger yeah,,0,1,FP
-86176,MOT,uhh,five uhh yeah,,0,1,FP
+85927,MOT,ding,is he done now ding he's done,,0,1,FP
 86263,MOT,a snake,a snake a snake now what,,0,1,FP
+86495,MOT,I don't want to make a road,road I don't want to make a road I'm make a,,0,1,FP
 86510,MOT,there must be two,there must be two there must be two hey,,0,1,FP
-86614,MOT,I do,I don't want to read them I do I don't,,0,1,FP
 86796,MOT,really,still that one really really,,0,1,FP
 86830,MOT,the balloon,the balloon the balloon alright,,0,1,FP
 86875,MOT,more,xxx more yeah,,0,1,FP
 86899,MOT,fix this,xxx fix this long shot,,0,1,FP
-86900,MOT,long shot,fix this long shot xxx,,0,1,FP
+86902,MOT,xxx,xxx xxx xxx yay,,0,1,FP
+86924,MOT,a tiger,a tiger a tiger roar,,0,1,FP
 86930,MOT,a person,a person a person what kind of person,,0,1,FP
 86944,MOT,swim swim swim swim,swim swim swim swim swim swim swim swim swim swim swim swim,,0,1,FP
+87107,MOT,no,no no I want you to I want you to make it,,0,1,FP
 87287,MOT,he's out,he's out he's out xxx aw,,0,1,FP
 87397,MOT,you don't think it was daddy,it's not daddy you don't think it was daddy who was it,,0,1,FP
 91109,MOT,kitty cats,kitty cats kitty cats no,,0,1,FP
@@ -101,9 +106,9 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 91154,MOT,it's the garbage can,that's garbage it's the garbage can oh,,0,1,FP
 91212,MOT,horsey,horsey horsey yes,,0,1,FP
 91284,MOT,a tail,a tail a tail no,,0,1,FP
-91289,MOT,what is it now,a big what is it now a balloon,,0,1,FP
 91338,MOT,one more time,xxx one more time yes,,0,1,FP
 91382,MOT,another dinosaur,a dinosaur another dinosaur xxx,,0,1,FP
+91458,MOT,he came out for you,he came out he came out for you yes,,0,1,FP
 91511,MOT,ready,I want to pop it ready I want to pop it,,0,1,FP
 91566,MOT,that's not yours,mine that's not yours it's mine,,0,1,FP
 91652,MOT,that's red,that's red that's red I hear the frog,,0,1,FP
@@ -112,161 +117,155 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 91811,MOT,kitty,no kitty yeah,,0,1,FP
 91854,MOT,it's the garbage can,that's garbage it's the garbage can oh,,0,1,FP
 91911,MOT,horsey,horsey horsey yes,,0,1,FP
-91954,MOT,you can't open it,can't open it you can't open it would you like some help opening it,,0,1,FP
 91982,MOT,a tail,a tail a tail no,,0,1,FP
-91987,MOT,what is it now,a big what is it now a balloon,,0,1,FP
 91999,MOT,do you want me to blow it up and then you can let it go,you want to pop it do you want me to blow it up and then you can let it go yes,,0,1,FP
 92078,MOT,another dinosaur,a dinosaur another dinosaur xxx,,0,1,FP
 92204,MOT,this,do you mean the purple balloon this that's the xxx balloon,,0,1,FP
 92211,MOT,ready,I want to pop it ready I want to pop it,,0,1,FP
-92222,MOT,that's all juicy,xxx that's all juicy xxx,,0,1,FP
 92266,MOT,that's not yours,mine that's not yours it's mine,,0,1,FP
 92355,MOT,that's red,that's red that's red I hear the frog,,0,1,FP
-95818,MOT,yeah,yeah yeah what should they do,,0,1,FP
+95829,MOT,yes,a star yes momma disappear him,,0,1,FP
 95844,MOT,you do it,I want you do it I want,,0,1,FP
 95913,MOT,definitely,definitely definitely yeah,,0,1,FP
 95937,MOT,yes,yeah yes yes,,0,1,FP
-96069,MOT,for,t for for,,0,1,FP
 96081,MOT,that's a w for whoopee,you know what this is that's a w for whoopee j for,,0,1,FP
-96085,MOT,Jack,Jack Jack whose Jack,,0,1,FP
 96088,MOT,yes,my school friend yes boing boing boing boing boing boing,,0,1,FP
 96092,MOT,want me to tell you want it is,you don't know what this one is want me to tell you want it is yeah,,0,1,FP
 96213,MOT,yeah,yeah yeah yeah,,0,1,FP
 96223,MOT,yeah,like the bowling alley yeah yeah,,0,1,FP
 96224,MOT,yeah,yeah yeah yeah,,0,1,FP
-96234,MOT,that's a spare,yeah that's a spare that's a spare,,0,1,FP
 96321,MOT,two,two two two,,0,1,FP
 96416,MOT,two,one two two,,0,1,FP
 96455,MOT,yeah,yeah yeah yeah,,0,1,FP
 96501,MOT,open it,you open it open it yeah,,0,1,FP
 96588,MOT,it was a dud,it's a dud it was a dud a dud,,0,1,FP
-96684,MOT,yeah,yeah yeah what should they do,,0,1,FP
+96695,MOT,yes,a star yes momma disappear him,,0,1,FP
 96710,MOT,you do it,I want you do it I want,,0,1,FP
 96803,CHI,yeah,yeah yeah yes,,0,1,FP
 96804,MOT,yes,yeah yes yes,,0,1,FP
-99458,MOT,like that,like that like that try again,,0,1,FP
-99474,MOT,yeah fishie,fishie yeah fishie what color,,0,1,FP
 99510,MOT,u,u u um,,0,1,FP
-99529,MOT,roar,tiger roar l,,0,1,FP
-99531,MOT,l,l l xxx my bus,,0,1,FP
 99556,MOT,yes,where yes m,,0,1,FP
-99557,MOT,m,yes m muh,,0,1,FP
-99571,MOT,where are you going,xxx xxx where are you going no,,0,1,FP
+99597,MOT,a,that's a walrus a a walrus,,0,1,FP
 99598,MOT,a walrus,a a walrus a walrus,,0,1,FP
 99668,MOT,a bear,bear a bear what is that,,0,1,FP
 99671,MOT,a dinosaur,dinosaur a dinosaur roar,,0,1,FP
 99713,MOT,a cat,a cat a cat meow,,0,1,FP
+99727,MOT,yes,red yes blue,,0,1,FP
 99729,MOT,yes,blue yes uh,,0,1,FP
-99750,MOT,sleeping,uh sleeping sleeping,,0,1,FP
+99821,MOT,tweet tweet tweet,tweet tweet tweet tweet bird,,0,1,FP
 99861,MOT,that's empty,that's empty that's empty that,,0,1,FP
+99863,MOT,you want that one,that you want that one the one with the snack,,0,1,FP
 99900,MOT,you want it again,yeah you want it again yeah again,,0,1,FP
 99945,CHI,it's a,look what I have now it's a it's a what,,0,1,FP
 99956,MOT,a snake,a snake a snake what's that,,0,1,FP
+99959,MOT,a tiger yeah he has sharp teeth like a tiger right,a tiger a tiger yeah he has sharp teeth like a tiger right yeah,,0,1,FP
 100008,MOT,it's still an elephant,still a elephant it's still an elephant yeah,,0,1,FP
 100020,MOT,which one's that,that which one's that this one is little or big,,0,1,FP
-100039,MOT,it is heavy,it's heavy it is heavy that's a star,,0,1,FP
 100041,MOT,that's a star,that's a star that's a star uh oh,,0,1,FP
-100045,MOT,the ribbon,yeah the ribbon xxx,,0,1,FP
+100076,MOT,yeah,a dog yeah you like that,,0,1,FP
 100124,MOT,a teddy bear,a bear a teddy bear yeah,,0,1,FP
 100845,MOT,a teddy bear,a bear a teddy bear yeah,,0,1,FP
+103165,MOT,a skyscraper,yeah a skyscraper yes,,0,1,FP
 103275,MOT,that's a flat one,that's a flat one that's a flat one got it,,0,1,FP
-103490,MOT,yeah,yeah yeah yup,,0,1,FP
 103501,MOT,a lion,lion a lion do you know what that is,,0,1,FP
-109720,MOT,oh well then he better drive the bus huh,that's the bus driver oh well then he better drive the bus huh is it a girl or a boy bus driver,,0,1,FP
 109723,MOT,a boy,a boy a boy yeah,,0,1,FP
-109741,MOT,here comes a bear,yeah here comes a bear no,,0,1,FP
 109759,MOT,the bus driver's gonna stay with the bus,but not the bus driver the bus driver's gonna stay with the bus yeah,,0,1,FP
 109778,MOT,Braxton,Brax Braxton Brax,,0,1,FP
-109868,MOT,no they're dolphins silly,a whales no they're dolphins silly how many dolphins are there,,0,1,FP
 109944,CHI,what's it,look what I have now what's it do you know what is it,,0,1,FP
 109949,MOT,a balloon,a balloon a balloon blow it up,,0,1,FP
 110001,CHI,what,look what I have now Es what look at the toys,,0,1,FP
 110004,MOT,the daddy elephant,the daddy elephant the daddy elephant alright,,0,1,FP
 110026,MOT,a snake,a snake a snake eww,,0,1,FP
+110071,MOT,what do you wish for,yeah what do you wish for umm,,0,1,FP
 110076,MOT,your boat,yeah your boat yeah,,0,1,FP
 110142,MOT,oh they eat in the jungle,they eat in the jungle oh they eat in the jungle yeah,,0,1,FP
-110284,MOT,oh that could be a bath,mom is this the bath oh that could be a bath a bus bath huh,,0,1,FP
-110309,MOT,it knows a trick,but this elephant can be in the circus it knows a trick no,,0,1,FP
+110182,MOT,xxx eat in the jungle,he doesn't say any of that xxx eat in the jungle you can eat in the jungle,,0,1,FP
+110200,MOT,they want to eat their snacks in there,they want to eat someone's food in the backpack they want to eat their snacks in there yeah,,0,1,FP
+110241,MOT,this bear needs his hair combed,yeah this bear needs his hair combed no,,0,1,FP
+110274,MOT,down,you wanna get down down xxx,,0,1,FP
 110314,MOT,the jungle,the jungle the jungle yeah,,0,1,FP
 110508,MOT,alright,yeah alright it's getting taller,,0,1,FP
+110617,MOT,a horse,a horse a horse do you wish you had a horse,,0,1,FP
 110662,MOT,yeah,a rabbit yeah yeah,,0,1,FP
 110703,MOT,do you want some of these,I wanna do that again do you want some of these I want some of these,,0,1,FP
 110740,MOT,yeah,yeah yeah they're gonna go to school,,0,1,FP
+110832,MOT,oh,you're gonna xxx really slobbery oh you've got slobber all over you,,0,1,FP
 110850,MOT,you wanna do it,I want it you wanna do it you got it,,0,1,FP
 110887,MOT,again,blow it up again yeah,,0,1,FP
+110906,MOT,no,a scary snake no not the snake,,0,1,FP
+110959,MOT,kiss,kiss kiss xxx,,0,1,FP
 110961,MOT,mommy elephant,xxx mommy elephant yeah,,0,1,FP
 110963,MOT,xxx a snake,yeah xxx a snake no it's not,,0,1,FP
 111105,MOT,xxx,like that xxx do you want to have a chocolate milk party,,0,1,FP
 111106,MOT,do you want to have a chocolate milk party,xxx do you want to have a chocolate milk party no,,0,1,FP
 111120,MOT,no,no no no,,0,1,FP
 111121,MOT,no,no no no,,0,1,FP
+111126,MOT,xxx,yeah xxx I don't want chocolate milk,,0,1,FP
 111128,MOT,the bear does,I don't want chocolate milk the bear does the bear loves chocolate milk,,0,1,FP
-111130,MOT,that's what makes bears brown,the bear loves chocolate milk that's what makes bears brown lots and lots of chocolate milk,,0,1,FP
 111172,MOT,no,no no no,,0,1,FP
 111173,MOT,no,no no no,,0,1,FP
 111182,MOT,xxx my bathtub,xxx xxx my bathtub xxx my bath,,0,1,FP
 134658,MOT,water,he wants water water ok,,0,1,FP
 134669,MOT,I'm hungry,I'm hungry I'm hungry I want something to eat,,0,1,FP
 134676,MOT,I love chicken,chicken I love chicken chicken chicken chicken chicken chicken,,0,1,FP
-134737,MOT,I like strawberry,yes I like strawberry huh,,0,1,FP
 134940,MOT,Big Bird is talking,Big Bird is talking Big Bird is talking yes,,0,1,FP
+134942,MOT,to who,yes to who to you and me,,0,1,FP
 135019,MOT,a clown,xxx a clown a clown,,0,1,FP
 135048,MOT,it's an elephant,it's an elephant it's an elephant a froggy,,0,1,FP
+135058,MOT,they match,there's two elephants and they match they match see match,,0,1,FP
 135182,MOT,blue,yellow blue yellow,,0,1,FP
 135298,MOT,this is the daddy,I know this is the daddy and this is the daddy,,0,1,FP
 135299,MOT,and this is the daddy,this is the daddy and this is the daddy and this is the daddy,,0,1,FP
 135300,MOT,and this is the daddy,and this is the daddy and this is the daddy no,,0,1,FP
-135425,MOT,you're hungry,I'm hungry you're hungry it's because you didn't eat lunch did ya,,0,1,FP
+135302,MOT,this is the Carly,no this is the Carly this is the Carly,,0,1,FP
 135454,MOT,a snake,snakey snake a snake yes,,0,1,FP
 135669,MOT,water,he wants water water ok,,0,1,FP
 135680,MOT,I'm hungry,I'm hungry I'm hungry I want something to eat,,0,1,FP
 135687,MOT,I love chicken,chicken I love chicken chicken chicken chicken chicken chicken,,0,1,FP
-135747,MOT,I like strawberry,yes I like strawberry huh,,0,1,FP
 135772,MOT,a lot,yes a lot yes,,0,1,FP
 135848,MOT,xxx,and xxx xxx what are xxx,,0,1,FP
+135956,MOT,to who,yes to who to you and me,,0,1,FP
 152461,MOT,a star,I don't know a star a star it doesn't want to stay,,0,1,FP
 152636,MOT,do the blocks want to go to school,yeah the blocks going to school do the blocks want to go to school huh,,0,1,FP
+152663,MOT,so now they're all going to school,ohh so now they're all going to school yeah going to school,,0,1,FP
 152673,MOT,yeah,put them back there yeah okay they're at school,,0,1,FP
+152681,MOT,what happened to the bus,what happened to the bus what happened to the bus it's,,0,1,FP
 152766,MOT,okay,want me to do it okay I want to do it,,0,1,FP
 152843,MOT,yeah,daddy and mommy yeah ohh,,0,1,FP
 153026,MOT,a star,I don't know a star a star it doesn't want to stay,,0,1,FP
-153096,MOT,pink,pink pink roar,,0,1,FP
 153201,MOT,do the blocks want to go to school,yeah the blocks going to school do the blocks want to go to school huh,,0,1,FP
+153228,MOT,so now they're all going to school,ohh so now they're all going to school yeah going to school,,0,1,FP
 153238,MOT,yeah,put them back there yeah okay they're at school,,0,1,FP
-153917,MOT,yay,I'm gonna make it big again yay there's,,0,1,FP
-154037,CHI,pronouns,what are they pronouns pronouns pronouns they're seals,,0,1,FP
+153246,MOT,what happened to the bus,what happened to the bus what happened to the bus it's,,0,1,FP
+153844,MOT,oh that's the block's seat,that's block's seat oh that's the block's seat,,0,1,FP
+153857,MOT,you got me,you getting me all wet baby you got me I got on all of you,,0,1,FP
 154043,MOT,okay buddy,pronouns okay buddy they're pronouns,,0,1,FP
-154044,MOT,they're pronouns,okay buddy they're pronouns these are seals,,0,1,FP
 154045,MOT,these are seals,they're pronouns these are seals you know what they sound like,,0,1,FP
 154182,MOT,the baby elephant,baby elephant the baby elephant yeah,,0,1,FP
 154183,MOT,yeah,the baby elephant yeah yeah,,0,1,FP
 154553,MOT,oh the baby wants to take a bath,wanna take a bath uh oh the baby wants to take a bath okay,,0,1,FP
-154554,MOT,okay,oh the baby wants to take a bath okay baby's taking a bath,,0,1,FP
-154623,MOT,yay,I'm gonna make it big again yay there's,,0,1,FP
+154563,MOT,you got me,you getting me all wet baby you got me I got on all of you,,0,1,FP
 154746,MOT,pronouns,pronouns pronouns they're seals,,0,1,FP
 154747,MOT,they're seals,pronouns they're seals no those are pronouns,,0,1,FP
 154749,MOT,pronouns,no those are pronouns pronouns okay buddy,,0,1,FP
 154750,MOT,okay buddy,pronouns okay buddy they're pronouns,,0,1,FP
-154751,MOT,they're pronouns,okay buddy they're pronouns these are seals,,0,1,FP
 154752,MOT,these are seals,they're pronouns these are seals you know what they sound like,,0,1,FP
 154875,MOT,oh a snake,snake oh a snake there's another snake,,0,1,FP
 154890,MOT,yeah,the baby elephant yeah yeah,,0,1,FP
 154956,MOT,like daddy's car,yeah I'm a loud car like daddy's car yeah,,0,1,FP
 156030,MOT,and a froggie,whoa and a froggie a froggie,,0,1,FP
+156033,MOT,oops daddy,oops daddy oops daddy oops a daisy,,0,1,FP
 156043,MOT,oops a daisy,oops a daisy oops a daisy oops a daisy,,0,1,FP
 156044,MOT,oops a daisy,oops a daisy oops a daisy oops a daisy,,0,1,FP
 156046,MOT,oops a daisies,oops a daisy oops a daisies oops a daisy,,0,1,FP
-156047,MOT,oops a daisy,oops a daisies oops a daisy scutch,,0,1,FP
 156079,MOT,yeah,yeah yeah yeah,,0,1,FP
-156105,MOT,yuck,not in your mouth yuck not in your mouth,,0,1,FP
 156119,MOT,no you don't like that one,no no you don't like that one no,,0,1,FP
 156154,MOT,you knocked it,knocked it you knocked it yeah,,0,1,FP
 156158,MOT,oops a daisy,oops a daisy oops a daisy oops a daisy,,0,1,FP
 156159,MOT,oops a daisy,oops a daisy oops a daisy oops a daisy,,0,1,FP
 156161,MOT,oops a daisy,oops a daisy oops a daisy xxx again,,0,1,FP
 156195,MOT,sleeping,what sleeping they're sleeping,,0,1,FP
-156211,MOT,yup doggy,doggy yup doggy they're playing,,0,1,FP
-156218,MOT,are they sleeping,sleeping are they sleeping yeah,,0,1,FP
+156202,MOT,doggy,doggy doggy what are they doing here,,0,1,FP
 156237,MOT,that doesn't look like daddy,daddy that doesn't look like daddy yeah,,0,1,FP
 156241,MOT,Nemo,dad Nemo no,,0,1,FP
 156247,MOT,it's a birdie,dad it's a birdie yeah,,0,1,FP
@@ -279,57 +278,56 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 156594,MOT,what's the car say,what the car say again what's the car say uh oh,,0,1,FP
 156654,MOT,and the eyes open,eyes and the eyes open yeah,,0,1,FP
 156683,MOT,xx,xxx xx yeah,,0,1,FP
-156693,MOT,say tadah,xxx say tadah xxx,,0,1,FP
 156757,MOT,you wanna go get it,yeah you wanna go get it yeah,,0,1,FP
-156781,MOT,she's gonna drink it,yeah she's gonna drink it yeah,,0,1,FP
 156787,MOT,some more,some more some more yeah,,0,1,FP
 159803,MOT,he's talking,he's talking he's talking yeah,,0,1,FP
 159896,MOT,hmm,hmm hmm xxx,,0,1,FP
+159914,MOT,bang,xxx bang what do you think,,0,1,FP
 159919,MOT,yeah,xxx yeah hmm,,0,1,FP
 159934,MOT,that's purple,this one that's purple that one is blue,,0,1,FP
-159975,MOT,the purple inside the,the green inside the red the purple inside the green,,0,1,FP
+160037,MOT,oh,xxx oh jiminy crickets,,0,1,FP
 160119,MOT,but do you think it's the mommy's baby,yeah but do you think it's the mommy's baby no,,0,1,FP
 160124,MOT,the mom's uncle,the mom's cousin the mom's uncle no,,0,1,FP
-160139,MOT,who's that,my daddy who's that who's that,,0,1,FP
 160188,MOT,the moon,moon the moon what does that mean,,0,1,FP
 160271,MOT,no,no no why not,,0,1,FP
 160322,MOT,two,one two two,,0,1,FP
 160405,MOT,did you ever swim in the ocean,the ocean did you ever swim in the ocean no,,0,1,FP
 160467,MOT,what's in there,what's in here what's in there umm,,0,1,FP
+160519,MOT,you're tricky,xxx you're tricky give me that thing,,0,1,FP
 160568,MOT,are you okay,xxx are you okay yeah,,0,1,FP
 160609,MOT,don't bite me,no don't bite me no,,0,1,FP
 160764,MOT,a fishie,octopus a fishie fishie,,0,1,FP
-160798,MOT,and then they sleep at night,yeah and then they sleep at night yeah,,0,1,FP
+160768,MOT,a fish,a fish a fish aww,,0,1,FP
 160852,MOT,no,no no xxx,,0,1,FP
 160872,MOT,okay,this is the school okay that's the school,,0,1,FP
 197045,MOT,no,no no xxx,,0,1,FP
 197098,MOT,a brush,brush a brush oh wow,,0,1,FP
-197105,MOT,yeah,brush the baby's yeah yeah,,0,1,FP
-197149,MOT,mhm,a y mhm I think that's a one,,0,1,FP
 197181,MOT,syrup,syrup syrup yeah the baby had pancakes,,0,1,FP
 197182,MOT,yeah the baby had pancakes,syrup yeah the baby had pancakes yes,,0,1,FP
-197234,MOT,got it,what you gonna do got it yes,,0,1,FP
 197258,MOT,yeah um Cheerios,ooh yeah um Cheerios yeah,,0,1,FP
 197259,MOT,yeah,yeah um Cheerios yeah that,,0,1,FP
 197260,MOT,that,yeah that one two three,,0,1,FP
 197270,MOT,a diaper change,a diaper change a diaper change maybe,,0,1,FP
 197286,MOT,that's the moon,that's the moon that's the moon is that goodnight time,,0,1,FP
 197300,MOT,yeah it's stuck,it's stuck yeah it's stuck okay,,0,1,FP
+197332,MOT,is that a walrus,two is that a walrus is that a walrus,,0,1,FP
 197333,MOT,is that a walrus,is that a walrus is that a walrus yeah,,0,1,FP
 197357,MOT,Cheerios,Cheerios Cheerios that's my Cheerios,,0,1,FP
 197377,MOT,what you want,ugh what you want what do you want,,0,1,FP
 197378,MOT,what do you want,what you want what do you want have two,,0,1,FP
+197387,MOT,no you want more,here no you want more you want more,,0,1,FP
 197396,MOT,no,no Km have some no Km's having some,,0,1,FP
 197442,MOT,what is that,no what is that no,,0,1,FP
 197473,MOT,a balloon,balloon a balloon okay ready,,0,1,FP
-197561,CHI,huh,look huh what's there,,0,1,FP
+197530,MOT,it's over there,yes it's over there there it is,,0,1,FP
 197568,MOT,huh a snake,snake huh a snake that's snake,,0,1,FP
 197570,MOT,a snake,that's snake a snake that's snake,,0,1,FP
 197622,MOT,that's right,the snake that's right he's long huh,,0,1,FP
 197659,MOT,no,a spoon no yeah,,0,1,FP
-197681,MOT,stackie cups,cups stackie cups stackie cups,,0,1,FP
+197664,MOT,want more Cheerios,let's get some more Cheerios want more Cheerios yeah,,0,1,FP
+197715,MOT,oh,syrup oh baby eat syrup,,0,1,FP
+197731,MOT,some milk,xxx some milk yes,,0,1,FP
 197733,MOT,yeah,yes yeah milk,,0,1,FP
-197754,MOT,doggies,that's doggies doggies oh,,0,1,FP
 197767,MOT,yeah,look tip yeah yes,,0,1,FP
 197769,MOT,cheep cheep,yes cheep cheep yeah cheep cheep,,0,1,FP
 197778,MOT,a horsie yeah,oh that's a horsie a horsie yeah that's a big horsie huh,,0,1,FP
@@ -342,15 +340,13 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 197970,MOT,other one,other one other one yeah,,0,1,FP
 197979,MOT,the baby going to sleep,yes the baby going to sleep yes,,0,1,FP
 198013,MOT,yeah right there,bear right there yeah right there yeah where you gonna put the bear,,0,1,FP
-198032,MOT,bubbles,yes have bubbles bubbles yes,,0,1,FP
 198044,MOT,you want some bubbles,bubbles yeah you want some bubbles some bubbles,,0,1,FP
 198108,MOT,more bubbles,more bubbles more bubbles yes,,0,1,FP
 211648,MOT,no,no no no,,0,1,FP
 211651,MOT,you don't want to,no I don't want to you don't want to okay,,0,1,FP
+211663,MOT,yeah you can do the kids,no do kids yeah you can do the kids yeah,,0,1,FP
 211666,MOT,no not Ll,no no not Ll no not Ll,,0,1,FP
-211675,MOT,where's the people,the people can go in here where's the people yeah,,0,1,FP
-211682,MOT,oopsy,oopsy daisy oopsy fishies,,0,1,FP
-211714,MOT,you wanna drive them,peoples you wanna drive them yeah,,0,1,FP
+211669,MOT,yeah kids,kids yeah kids xxx,,0,1,FP
 211777,MOT,school bus,school bus school bus xxx,,0,1,FP
 211834,MOT,airplane,airplane airplane yeah,,0,1,FP
 211885,MOT,oh that's a cup,cup oh that's a cup that's a cup,,0,1,FP
@@ -360,24 +356,23 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 212023,MOT,fishie,fishie fishie more,,0,1,FP
 212038,MOT,yeah,this one yeah that one,,0,1,FP
 212039,MOT,that one,yeah that one no,,0,1,FP
-212043,MOT,empty right,empty empty right that one's empty,,0,1,FP
+212041,MOT,no,no no empty,,0,1,FP
 212066,MOT,more,more more okay,,0,1,FP
 212106,MOT,more,more more okay,,0,1,FP
 212173,MOT,a bear,bear a bear what is it,,0,1,FP
 212207,MOT,okay,xxx gesture okay oh yeah,,0,1,FP
+212228,MOT,xxx,what is it xxx xxx,,0,1,FP
 212231,MOT,big and,big big and small,,0,1,FP
+212292,MOT,it's moving,moving right it's moving he's moving,,0,1,FP
 212354,MOT,more,xxx more xxx,,0,1,FP
 212369,MOT,mhm,yellow mhm yellow bus,,0,1,FP
 212487,MOT,the little elephant,xxx the little elephant put the little elephant in the car,,0,1,FP
-212488,MOT,put the little elephant in the car,the little elephant put the little elephant in the car here,,0,1,FP
 212516,MOT,mhm,mama mhm no dada,,0,1,FP
 212517,MOT,no dada,mhm no dada no dada,,0,1,FP
 212518,MOT,no dada,no dada no dada I'm sorry,,0,1,FP
 212538,MOT,yeah,yeah yeah more,,0,1,FP
-212581,MOT,what's the matter,car what's the matter boo boo,,0,1,FP
 212631,MOT,letters,letters letters mhm,,0,1,FP
 212661,MOT,yeah,yeah yeah okay,,0,1,FP
-212688,MOT,no,no no what's he say,,0,1,FP
 212707,MOT,that way,xxx that way that way,,0,1,FP
 212708,MOT,that way,that way that way this way,,0,1,FP
 212829,MOT,I know we'll get there,I want fishie I know we'll get there I promise,,0,1,FP
@@ -391,26 +386,25 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 213196,MOT,the daddy elephant,xxx daddy elephant the daddy elephant I don't know where the daddy elephant is,,0,1,FP
 213213,MOT,huh,I do it huh I do it,,0,1,FP
 213226,MOT,yeah,yeah yeah yeah,,0,1,FP
-213290,MOT,yeah,color yeah colored on her I know,,0,1,FP
 213315,MOT,yeah,yeah yeah is xxx color on her,,0,1,FP
 213330,MOT,red,red red yeah,,0,1,FP
 213331,MOT,yeah,red yeah oh silly,,0,1,FP
+213393,MOT,he popped out,popped out he popped out help him pop out,,0,1,FP
 213424,MOT,no,no no no,,0,1,FP
-213446,MOT,they're guys yeah,they're guys they're guys yeah drive,,0,1,FP
 213479,MOT,they are making a noise,they're making a noise they are making a noise xxx,,0,1,FP
 214654,MOT,shoes,shoes shoes oh what are these guys,,0,1,FP
 214682,MOT,his mommy,his mommy his mommy what's his daddy doing,,0,1,FP
 214877,MOT,empty,empty empty yeah,,0,1,FP
 214893,MOT,they spray water,they spray water they spray water you're right they do spray water,,0,1,FP
 214912,MOT,you like the car,the car you like the car yeah,,0,1,FP
+214913,MOT,yeah,you like the car yeah yeah,,0,1,FP
 214983,MOT,turn it,turn it turn it yeah,,0,1,FP
-215048,MOT,a mirror,a mirror a mirror can I have more,,0,1,FP
 215074,MOT,yes,yes yes yeah,,0,1,FP
 215118,MOT,no,no no xxx,,0,1,FP
 215123,MOT,oh,you do like that oh I can't,,0,1,FP
-215176,MOT,you push it hard hard,you push it you push it hard hard yeah,,0,1,FP
+215152,MOT,a spoon,spoon a spoon is it like a hat for the elephant,,0,1,FP
 215213,MOT,yeah,xxx yeah it's stuck,,0,1,FP
-215238,MOT,xxx eat,they have to eat xxx eat who can eat it,,0,1,FP
+215276,MOT,need a wipe,oh you need a need a wipe a wipe,,0,1,FP
 236453,MOT,yeah,cat yeah cat,,0,1,FP
 236522,MOT,ta da,xxx ta da xxx,,0,1,FP
 236659,MOT,yeah,cat yeah cat,,0,1,FP
@@ -420,23 +414,24 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 236687,MOT,yeah,xxx yeah huh,,0,1,FP
 236691,MOT,bird,xxx bird bird,,0,1,FP
 236737,MOT,you want some,you want some you want some xxx,,0,1,FP
+236751,MOT,like that,xxx like that like this,,0,1,FP
 236752,MOT,like this,like that like this boo,,0,1,FP
 236841,MOT,huh,xxx huh huh,,0,1,FP
 236842,MOT,huh,huh huh huh,,0,1,FP
+236853,MOT,is he soft,xxx is he soft aw he's soft,,0,1,FP
 236869,MOT,hmm,xxx hmm hmm,,0,1,FP
 236893,MOT,huh,put the car in the bag huh put the car in the bag,,0,1,FP
 236904,MOT,no,mommom no mommom,,0,1,FP
 236912,MOT,come back,come back come back xxx,,0,1,FP
 236994,MOT,hmm,xxx hmm xxx,,0,1,FP
-237032,MOT,nice hat,oh hat nice hat huh,,0,1,FP
+237072,MOT,bounce,xxx bounce bounce,,0,1,FP
 237074,MOT,bounce,bounce bounce xxx,,0,1,FP
-237108,MOT,who is that,whose this who is that whose that,,0,1,FP
-237151,MOT,who won,ehh who won xxx,,0,1,FP
 237199,MOT,out came the sun,xxx out came the sun and dried up all the rain,,0,1,FP
 237205,MOT,itsy bitsy,xxx itsy bitsy xxx,,0,1,FP
+237225,MOT,Mc sing,well you sing Mc sing the it,,0,1,FP
+238046,MOT,bye bye jack in the box,jack in the box bye bye jack in the box bye bye jack in the box,,0,1,FP
 238072,MOT,what song is that,what song is that what song is that xxx,,0,1,FP
-238104,MOT,you broke it,that one you broke it no more singing,,0,1,FP
-238190,MOT,fish,fish fish another fish,,0,1,FP
+238288,MOT,one,you can have one one no two,,0,1,FP
 238294,MOT,do you want one,no two do you want one no two,,0,1,FP
 238315,MOT,do you want this one or this one,gesture do you want this one or this one I don't want that one mommy,,0,1,FP
 238346,MOT,can you do it,no can you do it no,,0,1,FP
@@ -445,13 +440,13 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 238400,MOT,is it,no monkey is it monkey,,0,1,FP
 238427,MOT,uh huh,big elephant uh huh daddy,,0,1,FP
 238463,MOT,blue elephant,blue elephant blue elephant big elephant,,0,1,FP
+238482,MOT,cake we need a cake,cake cake we need a cake well let's get a cake,,0,1,FP
 238483,MOT,well let's get a cake,cake we need a cake well let's get a cake what can we use for a cake,,0,1,FP
 238486,MOT,daddy's gonna eat cake,dad gonna eat cake daddy's gonna eat cake who else is gonna eat cake,,0,1,FP
 238606,MOT,more cake,more cake more cake night night cake,,0,1,FP
 238613,MOT,more cake going to bed,more cake going to bed more cake going to bed yeah,,0,1,FP
+241776,MOT,no what,no no what no no xxx animal,,0,1,FP
 241969,MOT,but the baby is sleeping,xxx baby but the baby is sleeping shh,,0,1,FP
-241974,MOT,the baby is sleeping,baby the baby is sleeping baby,,0,1,FP
-241981,MOT,are literally obsessed with the baby,I want baby are literally obsessed with the baby I want baby,,0,1,FP
 242096,MOT,what's in here,what's in here what's in here xxx,,0,1,FP
 242111,MOT,yeah,gesture yeah okay,,0,1,FP
 242138,MOT,what,mama what one,,0,1,FP
@@ -461,19 +456,22 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 242161,MOT,you want mama to help you,gesture you want mama to help you one,,0,1,FP
 242180,MOT,you're watching,ah you're watching gesture,,0,1,FP
 242181,CHI,gesture,you're watching gesture what,,0,1,FP
-242194,MOT,do you know what it is,do you know what it is do you know what it is xxx,,0,1,FP
+242184,MOT,we do like these,oh sorry we do like these ah we do like these,,0,1,FP
 242366,MOT,argh is a pirate,what argh argh is a pirate argh is a pirate,,0,1,FP
 242432,MOT,yeah,a baby yeah a baby,,0,1,FP
+242449,MOT,oh it's the baby's,no baby oh it's the baby's well is this mine,,0,1,FP
 242470,MOT,pillow,pillow pillow the pillow,,0,1,FP
 242543,MOT,can you say spoon,spoon can you say spoon spoon,,0,1,FP
 242589,MOT,baby,baby baby wake up baby,,0,1,FP
-248263,MOT,you wanna give it to her,a baby you wanna give it to her baby baby,,0,1,FP
+248248,MOT,fishie,fishie fishie oh another fishie,,0,1,FP
 248324,MOT,is this the school,you wanna make the school is this the school huh,,0,1,FP
-248339,MOT,oh okay,um these kids are gonna go right back in the bus oh okay they're gonna go right in the bus,,0,1,FP
+248485,MOT,what,you can have some what what do you want me to do,,0,1,FP
 248486,MOT,what do you want me to do,what what do you want me to do can't do it,,0,1,FP
+248505,CHI,gesture,okay gesture what,,0,1,FP
 248607,MOT,black car,xxx car black car the door's open,,0,1,FP
 248653,MOT,where is the black car going,xxx where is the black car going uh,,0,1,FP
 248674,MOT,it is,mhm it is mhm,,0,1,FP
+248920,MOT,use your muscles you almost had it,that one use your muscles you almost had it gesture,,0,1,FP
 249046,MOT,uh huh,and it can get bigger and bigger uh huh xxx,,0,1,FP
 249070,MOT,uh huh,mommy it's gonna get real big uh huh it's gonna be real big so you gotta do it,,0,1,FP
 249161,MOT,no,no no xxx,,0,1,FP
@@ -483,19 +481,20 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 249838,MOT,yellow,yellow yellow MM,,0,1,FP
 249887,MOT,robot,a robot robot no no yuck yuck,,0,1,FP
 249942,MOT,what,mumma mumma what what,,0,1,FP
+249967,MOT,MM,MM do you want more MM do you want another one,,0,1,FP
 250002,MOT,no,no no xxx,,0,1,FP
-250216,MOT,turn,you gonna feed the baby turn wanna feed your baby,,0,1,FP
 250218,MOT,xxx feed the baby,wanna feed your baby xxx feed the baby xxx,,0,1,FP
+250250,MOT,uh oh what about the pillow,xxx uh oh what about the pillow the baby's pillow,,0,1,FP
 250257,MOT,chop chop,chop chop chop chop huh,,0,1,FP
 250297,MOT,a block,xxx a block xxx,,0,1,FP
 250301,MOT,a plane,a plane a plane xxx,,0,1,FP
 250303,MOT,a uh oh,xxx a uh oh uh oh,,0,1,FP
 250304,MOT,uh oh,a uh oh uh oh xxx,,0,1,FP
+250314,MOT,that's green,no that's green that's green red one,,0,1,FP
 250346,MOT,is that MM,xxx is that MM is that you,,0,1,FP
+250354,MOT,can you say MM,xxx can you say MM where's MM,,0,1,FP
 250355,MOT,where's MM,can you say MM where's MM where's MM,,0,1,FP
 250361,MOT,yup the baby,xxx the baby yup the baby baby sleeping,,0,1,FP
-250399,MOT,car,wow car car,,0,1,FP
-250430,MOT,Mm,xxx Mm xxx,,0,1,FP
 250435,MOT,bring me the bus,bring me the bus bring me the bus xxx car xxx,,0,1,FP
 250488,MOT,a robot,robot a robot xxx fish,,0,1,FP
 250496,MOT,shoe,shoe shoe xxx,,0,1,FP
@@ -504,96 +503,106 @@ row_id,speaker,utterance,context,init_type,y_true,y_pred,outcome
 250607,MOT,sock,sock sock xxx sock,,0,1,FP
 250662,MOT,what do duckies do,xxx what do duckies do what do duckies do,,0,1,FP
 250682,MOT,you want some,what you want some you want some,,0,1,FP
+250697,MOT,the baby eating it,baby the baby eating it whoa,,0,1,FP
 250979,MOT,a car,a car a car what about this one,,0,1,FP
+250980,MOT,what about this one,a car what about this one what's this one,,0,1,FP
 250985,MOT,a pirate ship,a pirate a pirate ship this,,0,1,FP
 251063,MOT,roar,roar roar xxx,,0,1,FP
 251067,MOT,what's that,xxx what's that xxx,,0,1,FP
 251070,MOT,pink,bunny pink pink bunny,,0,1,FP
 251079,MOT,what,mom what xxx,,0,1,FP
 251100,MOT,that's a big fishie,another fishie that's a big fishie huh,,0,1,FP
+251117,MOT,what color is your car,xxx mommy what color is your car xxx,,0,1,FP
 271426,MOT,no,no no okay,,0,1,FP
+271477,MOT,are you going to give her a bath,can we give her a bath are you going to give her a bath that's her bathtub,,0,1,FP
 271557,MOT,that one,no that one that,,0,1,FP
 271560,MOT,yeah,that one yeah that one,,0,1,FP
 271632,MOT,what's that,baby want powder what's that baby want a a powder,,0,1,FP
 271637,MOT,the sun,sun the sun that's right,,0,1,FP
 271642,MOT,and the who,baby want that and the who baby want this,,0,1,FP
-271761,MOT,you want one,yeah you want one yeah,,0,1,FP
 271838,MOT,yeah,glasses yeah mine glasses,,0,1,FP
-271887,MOT,ohh,yeah ohh uh daddy,,0,1,FP
-271911,MOT,push push harder,these push push harder no these ones,,0,1,FP
 271947,MOT,you think,ah baby you think yeah,,0,1,FP
 272000,MOT,no,those are yours no it's mine,,0,1,FP
-272006,MOT,you wear those,let me see you wear those you wear those when it's sunny outside,,0,1,FP
 272051,MOT,no,no no okay,,0,1,FP
 272092,MOT,no,no no she's,,0,1,FP
 287830,MOT,xxx,xxx crying xxx she's not crying,,0,1,FP
-288032,MOT,what do you say,need help what do you say you need help,,0,1,FP
+287846,MOT,you want soup,soup you want soup it's soup,,0,1,FP
+287905,MOT,a school bus,school bus a school bus can you,,0,1,FP
+287971,MOT,yellow bird,birdie yellow bird xxx puppies,,0,1,FP
 288128,MOT,is that a snake,what's that is that a snake a snake,,0,1,FP
-288231,MOT,clown clown,and a bunny clown clown clown clown,,0,1,FP
+288301,MOT,is that the teacher,vroom is that the teacher no,,0,1,FP
 290741,MOT,you not know,I not know you not know okay,,0,1,FP
 290755,MOT,no,no no does she does he like milk,,0,1,FP
 290779,MOT,no,no no okay,,0,1,FP
+290803,MOT,I don't think you drink coffee,mom mom mom mom mom do do do do you think I drink coffee I don't think you drink coffee do you think you drink coffee,,0,1,FP
 290815,MOT,what do you make the coffee in,you don't need an oven to make coffee what do you make the coffee in it it it it it it it it's me a oven,,0,1,FP
 291016,MOT,you gotta blow to make it big right,mom mom mom mom can have it big you gotta blow to make it big right you,,0,1,FP
 291114,MOT,xxx,mm hmm xxx xxx,,0,1,FP
-291166,MOT,a different truck,a different truck a different truck you know it is actually,,0,1,FP
-291189,MOT,it'll open it'll open,won't open it'll open it'll open mom mom mom,,0,1,FP
 291197,MOT,get one in there,get one in here get one in there yeah,,0,1,FP
 291276,MOT,ok sometimes what you need to do,yes yes ok sometimes what you need to do what,,0,1,FP
 291345,MOT,no,no no okay,,0,1,FP
 291355,MOT,what happened there,know what happened here what happened there mom mom mom when these,,0,1,FP
+291374,MOT,she's too big too,why she's too big too him too big,,0,1,FP
 291412,MOT,no,no no okay,,0,1,FP
 291418,MOT,which one are you gonna get,chocolate chocolate which one are you gonna get uh uh uh that one,,0,1,FP
 291438,MOT,what about daddy,uh huh what about daddy xxx,,0,1,FP
 291442,MOT,xxx,uh huh xxx him want that one,,0,1,FP
+295016,MOT,here,I want some in there here I want some from in there,,0,1,FP
 295039,MOT,a balloon,a balloon a balloon I want you to blow it up,,0,1,FP
+295061,CHI,what's in there,look what's in there what's in there,,0,1,FP
 295073,MOT,is there a snake in there,oh okay is there a snake in there yeah,,0,1,FP
 295104,MOT,Se look,I want to eat some Se look Se,,0,1,FP
 295137,MOT,Se look,uh Se look I don't want xxx,,0,1,FP
 295219,MOT,no,that's a pizza no that's not a pizza,,0,1,FP
 295273,MOT,a ball,ball a ball what color is it,,0,1,FP
-296982,MOT,again,again again xxx,,0,1,FP
+295284,MOT,want to feed the fish,you don't know want to feed the fish no,,0,1,FP
 297138,MOT,um,car um hmm,,0,1,FP
+297143,MOT,umm,a car umm hmm,,0,1,FP
 299613,MOT,no,no no xxx,,0,1,FP
-299665,MOT,who's inside this one,who's inside this one who's inside this one huh,,0,1,FP
 299743,MOT,she needs the tub,I think she needs the tub she needs the tub okay,,0,1,FP
-299746,MOT,with her baby elephant,with her baby elephant with her baby elephant okay,,0,1,FP
+299757,MOT,is the water coming out,yeah is the water coming out are we going to put bubbles in,,0,1,FP
+299811,MOT,yeah,how about that fish yeah yeah,,0,1,FP
 299905,MOT,no you don't want to,I don't want to no you don't want to I want to xxx,,0,1,FP
 299956,MOT,I think they're sharks,they're xxx I think they're sharks are they sharks,,0,1,FP
+300156,MOT,a wand,a wand a wand is it,,0,1,FP
 300364,MOT,they are,they're hungry they are yeah,,0,1,FP
+300390,MOT,what song is that,xxx what song is that xxx,,0,1,FP
+300580,MOT,what's that,xxx what's that what's that,,0,1,FP
 300606,MOT,you can have some,you can have some you can have some gesture,,0,1,FP
 300629,MOT,what is it,xxx what is it xxx,,0,1,FP
+300661,MOT,sorry,xxx sorry xxx,,0,1,FP
 300760,MOT,where's blue,there's Joe where's blue xxx,,0,1,FP
+300768,MOT,he's going to get you,he's going to get you he's going to get you wee,,0,1,FP
 300769,MOT,wee,he's going to get you wee he's going to get you,,0,1,FP
 300789,MOT,does the baby like the bath,you don't like the bath huh does the baby like the bath bath,,0,1,FP
 300801,MOT,night night,xxx night night night night,,0,1,FP
 300807,MOT,yea,xxx yea xxx,,0,1,FP
-300816,MOT,night night baby,night night night night baby sleeping,,0,1,FP
 300862,MOT,what's that,xxx what's that xxx,,0,1,FP
 300864,MOT,what,xxx what xxx,,0,1,FP
 300874,MOT,what's that,xxx what's that xxx,,0,1,FP
 300878,MOT,where's Tc,xxx where's Tc where's Tc,,0,1,FP
+300879,MOT,where's Tc,where's Tc where's Tc there he is,,0,1,FP
+300881,MOT,where's Tc,there he is where's Tc there he is,,0,1,FP
+300893,MOT,where's the ball Tc,xxx where's the ball Tc where's the ball,,0,1,FP
 302917,MOT,mmm,he's playing the bus mmm he's playing the bus,,0,1,FP
 302952,MOT,mhm,xxx school mhm what are they gonna learn at school,,0,1,FP
 302976,MOT,it doesn't match,xxx it doesn't match doesn't match,,0,1,FP
-303002,MOT,you need the bus,I need that one you need the bus how about I drive the bus and you drive the car,,0,1,FP
 303064,MOT,daddy,daddy daddy daddy,,0,1,FP
 303066,MOT,j for Jackson,daddy j for Jackson j for Jack Ja Jack,,0,1,FP
 303232,MOT,eat those,eat those eat those xxx,,0,1,FP
 303268,MOT,but what is it,xxx but what is it a xxx,,0,1,FP
-303270,MOT,a balloon,a xxx a balloon I wanna hold it,,0,1,FP
-303369,MOT,look it's gonna wrap around you,it's gonna get you look it's gonna wrap around you wrap around it's gonna,,0,1,FP
 303405,MOT,you need all of it,I need all of it you need all of it what do you need it for,,0,1,FP
-303698,MOT,mhm,you want to mhm I do,,0,1,FP
+303468,MOT,can you hear it,that do that can you hear it I'm a,,0,1,FP
+303479,MOT,okay,get the get the fish okay I'm xxx this,,0,1,FP
+303648,MOT,mm,there's a movie Sponge Bob mm Sponge Bob said,,0,1,FP
 303706,MOT,other way,that way other way this way,,0,1,FP
 321035,MOT,no,no no okay,,0,1,FP
 321082,MOT,yes,no yes I don't wanna mommy,,0,1,FP
 321142,MOT,no xxx we can do xxx later,I want xxx no xxx we can do xxx later no,,0,1,FP
-321187,MOT,what is this,this is not everything what is this no,,0,1,FP
 321230,MOT,woah,woah woah yeah,,0,1,FP
+321257,MOT,do you wanna put,don't do that do you wanna put no you don't put that in your mouth,,0,1,FP
 321258,MOT,no you don't put that in your mouth,do you wanna put no you don't put that in your mouth do you wanna blow up our,,0,1,FP
 321322,MOT,you want your green balloon,I want my green balloon you want your green balloon this is a green balloon,,0,1,FP
 321334,MOT,I gotta blow it up,I gotta blow it up I gotta blow it up I gotta blow it up,,0,1,FP
 321335,MOT,I gotta blow it up,I gotta blow it up I gotta blow it up I gotta blow it up,,0,1,FP
 321336,MOT,I gotta blow it up,I gotta blow it up I gotta blow it up mine,,0,1,FP
-321356,MOT,no,no no,,0,1,FP

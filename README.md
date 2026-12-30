@@ -1,6 +1,6 @@
 # Classifying Other-Initiated Repair in Parent-Child Interaction
 
-Exam project for Natural Language Processing (MSc Cognitive Science, Aarhus University) by Anne Skamris Holm, Nanna Klitgaard Damgaard and Frederikke Lykke Korreborg.
+Exam project for Natural Language Processing (MSc Cognitive Science, Aarhus University) by Anne Skamris Holm, Nanna Klitgaard Damgaard and Frederikke Lykke Korreborg. Fall 2026.
 
 We investigate whether a supervised classifier can identify other-initiated repair (OIR) initiations in transcribed conversations between parents and their typically developing (TD) or autistic (ASD) children. Each turn is classified as *repair* or *no repair*.
 
@@ -12,9 +12,11 @@ We investigate whether a supervised classifier can identify other-initiated repa
 
 ## Data availability
 
-**The data is not included and cannot be published.** The repair annotations are part of an ongoing PhD project whose results are not yet published. The transcripts come from the corpus described in Fusaroli et al. (2017).
+**The data is not included and cannot be published.** The repair annotations are part of an ongoing PhD project whose results are not yet published. The transcripts come from the corpus described in Fusaroli et al. (2019).
 
 The code therefore cannot be rerun without access to the data. The `data/` folder and the trained models are left out of this repository.
+
+Also, the trained classifyer models are too big to be uploaded on Github, however, all material, except the data, is on github so that they can be trained locally.
 
 ## Repository structure
 
@@ -52,7 +54,7 @@ NFA/
 4. Labels a turn as repair if it is annotated `T0`.
 5. Cleans the text: actions written between asterisks become `gesture`, underscores and plus signs become spaces, and other special characters except apostrophes are removed.
 6. Builds a context window of three turns (previous, current, next) within each visit.
-7. Splits TD and ASD separately into about 80 % training and 20 % test visits, so that no visit is in both.
+7. Splits TD and ASD separately into about 80 % training and 20 % test visits, so that no visit is split into both.
 
 Run it from `NFA/src/`. It uses the R packages `pacman`, `dplyr` and `tidyverse`.
 

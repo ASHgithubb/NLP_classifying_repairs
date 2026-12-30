@@ -1,7 +1,6 @@
 ---
 title: "Repairs | NLP 2026, CogSci @AU"
-subtitle: "Anne Skamris Holm"
-author: "Group members: Anne S. H., Frederikke, Nanna"
+author: "Group members: Anne Skamris Holm, Frederikke Lykke Korreborg, Nanna Klitgaard Damgaard"
 date: "2026"
 ---
 
