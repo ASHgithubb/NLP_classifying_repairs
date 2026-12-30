@@ -8,8 +8,6 @@ from sentence_transformers import SentenceTransformer
 PROJECT_ROOT = Path(__file__).resolve().parent.parent #NFA/
 DATA_DIR = PROJECT_ROOT / "data" #NFA/data
 
-SEED = 1983
-
 # Specify model
 MODEL_NAME = "sentence-transformers/all-mpnet-base-v2" 
 

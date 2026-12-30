@@ -2,7 +2,7 @@
 
 Exam project for Natural Language Processing (MSc Cognitive Science, Aarhus University) by Anne Skamris Holm, Nanna Klitgaard Damgaard and Frederikke Lykke Korreborg. Fall 2026.
 
-We investigate whether a supervised classifier can identify other-initiated repair (OIR) initiations in transcribed conversations between parents and their typically developing (TD) or autistic (ASD) children. Each turn is classified as *repair* or *no repair*.
+We investigate whether a supervised classifier can identify other-initiated repair (OIR) initiations in transcribed conversations between parents and their typically developing (TD) children or children with autism spectrum disorder (ASD). Each turn is classified as *repair* or *no repair*.
 
 | Research question | Trained on | Tested on |
 |---|---|---|
@@ -15,8 +15,6 @@ We investigate whether a supervised classifier can identify other-initiated repa
 **The data is not included and cannot be published.** The repair annotations are part of an ongoing PhD project whose results are not yet published. The transcripts come from the corpus described in Fusaroli et al. (2019).
 
 The code therefore cannot be rerun without access to the data. The `data/` folder and the trained models are left out of this repository.
-
-Also, the trained classifyer models are too big to be uploaded on Github, however, all material, except the data, is on github so that they can be trained locally.
 
 ## Repository structure
 
@@ -46,7 +44,7 @@ NFA/
 
 ## Preprocessing (R)
 
-`src/data_preprocessing.R` turns `data/full_dataset.csv` into the four train and test files. It does not need to be rerun if those files already exist.
+`src/data_preprocessing.R` turns `data/full_dataset.csv` into the four train and test files.
 
 1. Keeps only turns by the child (`CHI`) and the caregiver (`MOT`).
 2. Keeps the labels `T-1`, `T0` and `T+1`.
